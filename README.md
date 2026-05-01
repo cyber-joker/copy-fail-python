@@ -25,8 +25,7 @@ chmod +x copyfail_su.py
 ./copyfail_su.py --backup /tmp/su.bak --exec /full/path/to/binary
 ```
 
-After a successful run, restore the real `su` from the backup if the README of the upstream project recommends it (see copyfail-go’s docs).
-
+After a successful run, restore the real `su`.
 ## Recovery without `--backup`
 
 The PoC corrupts the **page cache** for `/usr/bin/su`. Do not assume the on-disk file is still trustworthy until you verify or reinstall.
